@@ -1,0 +1,16 @@
+/results/
+/task_generate/data/
+/task_generate/data.pickle
+/task_generate/data_50.pickle
+/task_generate/data_100.pickle
+/task_generate/data_200.pickle
+/task_generate/data_300.pickle
+/task_generate/data_500.pickle
+/task_generate/data_800.pickle
+/task_generate/data_1000.pickle
+/task_generate/data_1500.pickle
+/task_generate/data_2000.pickle
+/task_generate/data_2500.pickle
+/task_generate/test_big_results.pickle
+/task_generate/test_results.pickle
+/result_pic/
